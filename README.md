@@ -1,4 +1,4 @@
-This Github repository hosts a record of the hardware and software for my German midterm project, which is written about here: [sethmueller.page](https://sethmueller.page/post/animated-led-map-of-territorial-expansion-in-the-modern-day-german-region-road-trip-). I didn't use version control when developing everything so this merely serves as a place to share the code.
+This Github repository hosts a record of the hardware and software for my German midterm project, which is written about with images here: [https://sethmueller.page/post/animated-led-map-of-territorial-expansion-in-the-modern-day-german-region-road-trip-](https://sethmueller.page/post/animated-led-map-of-territorial-expansion-in-the-modern-day-german-region-road-trip-). I didn't use version control when developing everything so this merely serves as a place to share the code.
 
 **KiCad Files**: All of the PCB design is in the `germanymapKiCadArchive.zip` file. It should work in KiCad 9.0. I developed this across multiple computers so the footprints may be a bit messed up, if you don't refill the zones it should be fine.
 
